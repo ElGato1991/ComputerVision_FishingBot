@@ -1,0 +1,5 @@
+# Edit the paths below to point to your images folders
+path: . #C:\\Users\\adria\\Documents\\FishingBot
+train: images\\train
+val: images\\train
+names: ['wow', 'Bobber']
